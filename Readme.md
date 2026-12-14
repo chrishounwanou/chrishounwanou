@@ -26,7 +26,7 @@ Let’s connect and explore the endless possibilities in tech!
 
 
 ### Top languages
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=princeGedeon&langs_count=6)](https://github.com/princeGedeon/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=chrishounwanou&langs_count=6)](https://github.com/chrishounwanou/github-readme-stats)
 
 
 ### Tools and Technology
@@ -39,14 +39,14 @@ Let’s connect and explore the endless possibilities in tech!
 
 
 ### Github Trophy
-[![Trophy](https://github-profile-trophy.vercel.app/?username=princeGedeon)](https://github-profile-trophy.vercel.app/?username=princeGedeon)
+[![Trophy](https://github-profile-trophy.vercel.app/?username=princeGedeon)](https://github-profile-trophy.vercel.app/?username=chrishounwanou)
 
 
 
 <!-- START NEW SECTION -->
 <div align="center">
 <br><p align="centre"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{princeGedeon}/count.svg" /></p> 
+<p align="center"><img align="center" src="https://profile-counter.glitch.me/{chrishounwanou}/count.svg" /></p> 
 <br></div>
 
 
