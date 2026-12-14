@@ -1,6 +1,6 @@
-#### 👨‍💻 AI Researcher
+#### 👨‍💻 AI Research Scientist
 
-PhD Researcher at Mila - Quebec AI Institute and ULaval, working at the intersection of Reinforcement Learning, Large Language Models, and AI Agents. My goal is to develop intelligent systems that can learn, reason, and make robust decisions in complex and dynamic environments.
+PhD Researcher @ Mila, IID & ULaval, working at the intersection of Reinforcement Learning, Large Language Models, and AI Agents. My goal is to develop intelligent systems that can learn, reason, and make robust decisions in complex and dynamic environments.
 
 ---
 
@@ -39,7 +39,7 @@ Let’s connect and explore the endless possibilities in tech!
 
 
 ### Github Trophy
-[![Trophy](https://github-profile-trophy.vercel.app/?username=princeGedeon)](https://github-profile-trophy.vercel.app/?username=chrishounwanou)
+[![Trophy](https://github-profile-trophy.vercel.app/?username=chrishounwanou)](https://github-profile-trophy.vercel.app/?username=chrishounwanou)
 
 
 
