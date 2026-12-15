@@ -1,6 +1,6 @@
 #### 👨‍💻 AI Research Scientist
 
-PhD Researcher @ Mila, IID & ULaval, working at the intersection of Reinforcement Learning, Large Language Models, and AI Agents. My goal is to develop intelligent systems that can learn, reason, and make robust decisions in complex and dynamic environments.
+PhD Student Researcher @ Mila, IID & ULaval, working at the intersection of Reinforcement Learning, Large Language Models, and AI Agents. My goal is to develop intelligent systems that can learn, reason, and make robust decisions in complex and dynamic environments.
 
 ---
 
